@@ -1,0 +1,12 @@
+{
+  "name": "commit-twins",
+  "version": "0.1.0",
+  "description": "Find commits that were rewritten but keep the author, date and message of the original",
+  "type": "module",
+  "bin": { "commit-twins": "bin/commit-twins.js" },
+  "files": ["bin", "lib"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "repository": "github:mdnazmulislamkhan/commit-twins",
+  "license": "MIT"
+}
